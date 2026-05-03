@@ -1,0 +1,5 @@
+gap_id,institutional_setting,formal_rule,observed_practice,gap_type,ethical_sensitivity
+G001,synthetic_workplace,promotion based on documented criteria,informal sponsorship affects visibility,gatekeeping,medium
+G002,synthetic_school,all students may request support,students with confident parents receive faster help,access_inequality,medium
+G003,synthetic_clinic,patients seen by triage priority,known families receive informal guidance,navigation_advantage,medium
+G004,synthetic_local_council,decisions made in open meeting,informal consensus forms beforehand,informal_authority,low
